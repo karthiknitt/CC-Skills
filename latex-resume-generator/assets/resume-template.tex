@@ -1,0 +1,190 @@
+% ============================================================================
+% ATS-COMPLIANT PROFESSIONAL RESUME TEMPLATE
+% For Mid-to-Senior Management Professionals
+% Based on Consulting-Grade Resume Standards (McKinsey/BCG/Bain)
+% ============================================================================
+
+\documentclass[10pt, a4paper]{article}
+
+% ============================================================================
+% PACKAGES - ATS-Safe Selection
+% ============================================================================
+\usepackage[
+    ignoreheadfoot,
+    top=1.0cm,
+    bottom=1.0cm,
+    left=1.0cm,
+    right=1.0cm,
+    footskip=1.0cm,
+]{geometry}
+\usepackage{titlesec}       % Section formatting
+\usepackage{enumitem}       % List customization
+\usepackage{hyperref}       % Hyperlinks (used minimally)
+\usepackage{charter}        % Professional, readable font
+\usepackage[none]{hyphenat} % Prevent hyphenation
+\usepackage{needspace}      % Prevent orphaned sections
+
+% ============================================================================
+% FORMATTING CONFIGURATION
+% ============================================================================
+\pagestyle{empty}                    % No page numbers
+\setcounter{secnumdepth}{0}         % No section numbering
+\setlength{\parindent}{0pt}         % No paragraph indent
+\pagenumbering{gobble}              % Suppress page numbers
+
+% Section title formatting - clean underline style
+\titleformat{\section}{\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+% Hyperlink configuration - minimal styling for ATS
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+    pdfborder={0 0 0}
+}
+
+% ============================================================================
+% CUSTOM COMMANDS
+% ============================================================================
+% Job entry command
+\newcommand{\jobentry}[4]{%
+    \needspace{4\baselineskip}%
+    \textbf{#1} \hfill \textit{#2}\\
+    \textit{#3} #4%
+}
+
+% ============================================================================
+% DOCUMENT BEGINS
+% ============================================================================
+\begin{document}
+
+% ============================================================================
+% HEADER - Contact Information
+% ============================================================================
+\begin{center}
+    {\fontsize{16pt}{16pt}\selectfont \textbf{CANDIDATE NAME}}\\
+    \vspace{3pt}
+    \normalsize
+    \href{mailto:email@domain.com}{email@domain.com} \quad \textbar{} \quad 
+    \href{tel:+91-XXXXXXXXXX}{+91-XXXXXXXXXX} \quad \textbar{} \quad 
+    \href{https://linkedin.com/in/username}{linkedin.com/in/username}
+\end{center}
+
+\vspace{3pt}
+
+% ============================================================================
+% PROFESSIONAL SUMMARY
+% ============================================================================
+\section{Professional Summary}
+Dynamic \textbf{[Job Title]} with \textbf{[X]+ years} of experience in \textbf{[key area 1], [key area 2], and [key area 3]}. Proven ability to \textbf{[key achievement type 1]} and \textbf{[key achievement type 2]} across [industries]. Skilled in \textbf{[skill 1], [skill 2], and [skill 3]}. [Optional: Note about career break if applicable, framed positively.]
+
+% ============================================================================
+% CORE COMPETENCIES
+% ============================================================================
+\section{Core Competencies}
+[Competency 1] \textbar{} [Competency 2] \textbar{} [Competency 3] \textbar{} [Competency 4] \textbar{} [Competency 5] \textbar{} [Competency 6] \textbar{} [Competency 7] \textbar{} [Competency 8]
+
+% ============================================================================
+% KEY ACHIEVEMENTS
+% ============================================================================
+\section{Key Achievements}
+\begin{itemize}[leftmargin=10pt, noitemsep, topsep=0pt, label=-]
+    \item [Action verb] [achievement with specific metrics, e.g., "Spearheaded the construction and delivery of a 50,000 sq ft manufacturing plant within a 6-month timeline"]
+    \item [Action verb] [achievement with \%, \$, or numbers, e.g., "Achieved quarterly savings of \$80,000 by reducing operational losses"]
+    \item [Action verb] [achievement demonstrating impact, e.g., "Implemented automation resulting in 30\% reduction in errors"]
+    \item [Action verb] [achievement with scale indicators, e.g., "Managed execution of INR 1500 million project"]
+    \item [Action verb] [achievement with team/scope context, e.g., "Led team of 12 engineers across 3 departments"]
+    \item [Action verb] [achievement with business outcome, e.g., "Formulated go-to-market strategy for expansion into 6 new markets"]
+\end{itemize}
+
+% ============================================================================
+% PROFESSIONAL EXPERIENCE
+% ============================================================================
+\section{Professional Experience}
+
+% --- Career Break (if applicable) ---
+% Uncomment and customize if returning from a break
+%\textbf{Career Sabbatical -- Professional Development} \hfill \textit{MM/YYYY--Present}\\
+%\textit{Focus: [Upskilling Area]}
+%\begin{itemize}[leftmargin=10pt, noitemsep, topsep=0pt, label=-]
+%    \item Completed [Certification/Course] from [Institution]
+%    \item Developed [Project/Skill] through [Method]
+%    \item [Additional relevant activity]
+%\end{itemize}
+%\vspace{8pt}
+
+% --- Most Recent Position ---
+\textbf{Company Name, Location} \hfill \textit{MM/YYYY--MM/YYYY}\\
+\textit{Job Title}
+\begin{itemize}[leftmargin=10pt, noitemsep, topsep=0pt, label=-]
+    \item [Action verb] [responsibility/achievement with quantified impact]
+    \item [Action verb] [responsibility/achievement with metrics]
+    \item [Action verb] [responsibility/achievement demonstrating leadership]
+    \item [Action verb] [responsibility/achievement with business outcome]
+\end{itemize}
+
+\vspace{8pt}
+
+% --- Previous Position ---
+\textbf{Company Name, Location} \hfill \textit{MM/YYYY--MM/YYYY}\\
+\textit{Job Title}
+\begin{itemize}[leftmargin=10pt, noitemsep, topsep=0pt, label=-]
+    \item [Action verb] [responsibility/achievement with quantified impact]
+    \item [Action verb] [responsibility/achievement with metrics]
+    \item [Action verb] [responsibility/achievement demonstrating scope]
+    \item [Action verb] [responsibility/achievement with business outcome]
+\end{itemize}
+
+\vspace{8pt}
+
+% --- Earlier Position ---
+\textbf{Company Name, Location} \hfill \textit{MM/YYYY--MM/YYYY}\\
+\textit{Job Title}
+\begin{itemize}[leftmargin=10pt, noitemsep, topsep=0pt, label=-]
+    \item [Action verb] [key achievement 1]
+    \item [Action verb] [key achievement 2]
+    \item [Action verb] [key achievement 3]
+\end{itemize}
+
+% Add more positions as needed, reducing detail for older roles
+
+% ============================================================================
+% EDUCATION
+% ============================================================================
+\section{Education}
+\textbf{[Degree], [Institution], [Location] ([Year])} \textbar{} \textit{[Specialization/Focus Areas]}\\
+\textbf{[Degree], [Institution], [Location] ([Year])}\\
+\textbf{[Professional Certification], [Institution] ([Year])} % Optional
+
+% ============================================================================
+% SKILLS
+% ============================================================================
+\section{Skills}
+\begin{itemize}[leftmargin=10pt, noitemsep, topsep=0pt, label=-]
+    \item \textbf{Technical Skills:} [Tool 1] \textbar{} [Tool 2] \textbar{} [Tool 3] \textbar{} [Tool 4] \textbar{} [Tool 5]
+    \item \textbf{Methodologies:} [Method 1] \textbar{} [Method 2] \textbar{} [Method 3]
+    \item \textbf{Soft Skills:} [Skill 1] \textbar{} [Skill 2] \textbar{} [Skill 3] \textbar{} [Skill 4]
+\end{itemize}
+
+% ============================================================================
+% CERTIFICATIONS (Optional Section)
+% ============================================================================
+\section{Certifications}
+\begin{itemize}[leftmargin=10pt, noitemsep, topsep=0pt, label=-]
+    \item [Certification Name] -- [Issuing Organization] ([Year])
+    \item [Certification Name] -- [Issuing Organization] ([Year])
+    \item [Certification Name] -- [Issuing Organization] ([Year])
+\end{itemize}
+
+% ============================================================================
+% EXTRACURRICULAR ACTIVITIES (Optional Section)
+% ============================================================================
+\section{Extracurricular Activities}
+\begin{itemize}[leftmargin=10pt, noitemsep, topsep=0pt, label=-]
+    \item [Activity demonstrating leadership or relevant skill]
+    \item [Volunteer work, community involvement, or professional associations]
+    \item [Notable personal achievement relevant to professional brand]
+\end{itemize}
+
+\end{document}
